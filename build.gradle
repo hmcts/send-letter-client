@@ -16,7 +16,7 @@ version buildNumber
 
 checkstyle {
     maxWarnings = 0
-    toolVersion = '14.4.0'
+    toolVersion = '14.6.0'
 }
 
 dependencyUpdates.resolutionStrategy {
